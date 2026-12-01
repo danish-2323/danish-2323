@@ -1,46 +1,95 @@
  <div align="center">
 
-# Danish M
-
-**AI & Data Science Undergraduate | Aspiring AI Engineer**
-
-Building intelligent systems through software engineering, machine learning, and continuous experimentation.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:102A43,100:00D9FF&height=3" width="100%"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/danishm23/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0d1117?style=for-the-badge&logo=vercel)](https://danish-2323.github.io/danish/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-0d1117?style=for-the-badge&logo=github)](https://github.com/danish-2323)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=850&lines=DANISH+M;AI+%26+DATA+SCIENCE+ENGINEER;BUILDING+INTELLIGENT+SYSTEMS;SOFTWARE+%7C+MACHINE+LEARNING+%7C+RESEARCH" />
+
+<br/>
+
+**Engineering Intelligence. Building What Matters.**
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=00D9FF)](https://www.linkedin.com/in/danishm23/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=flat-square&logo=vercel&logoColor=00D9FF)](https://danish-2323.github.io/danish/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=flat-square&logo=github&logoColor=00D9FF)](https://github.com/danish-2323)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,100:0D1117&height=2" width="75%"/>
 
 </div>
 
----
+## `01 / PROFILE`
 
-## About Me
+I'm a **B.Tech Artificial Intelligence & Data Science undergraduate** focused on the intersection of software engineering and intelligent systems.
 
-I'm a B.Tech Artificial Intelligence and Data Science student passionate about software development and intelligent systems.
+I enjoy understanding complex technical concepts, translating them into working implementations, and building software that solves practical problems.
 
-I focus on turning theoretical concepts into practical implementations while strengthening my foundations in computer science and engineering.
+My approach is simple: understand the fundamentals, engineer the solution, test the implementation, and keep improving.
 
-### Areas of Interest
+## `02 / TECHNICAL DOMAINS`
 
-- Artificial Intelligence & Machine Learning
-- Data Science & Predictive Analytics
-- Java & Backend Development
-- Causal Machine Learning
-- Graph Learning & Natural Language Processing
+| Domain | Focus |
+|:---|:---|
+| Artificial Intelligence | Intelligent applications and AI integration |
+| Machine Learning | Predictive modelling and model development |
+| Software Engineering | Backend development and application architecture |
+| Data Science | Data analysis and statistical modelling |
+| Advanced ML | Causal ML, Graph Learning and NLP |
 
-### Current Focus
+## `03 / TECHNOLOGY STACK`
 
-- Strengthening Data Structures and Algorithms.
-- Building full-stack applications and backend systems.
-- Exploring practical AI/ML implementations.
-- Developing projects with an emphasis on clean architecture and maintainability.
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,c,js,sql&theme=dark" />
+
+**FRAMEWORKS & DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=spring,react,html,css,flutter&theme=dark" />
+
+**TOOLS & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,mysql,postgres&theme=dark" />
+
+</div>
+
+## `04 / SELECTED ENGINEERING WORK`
+
+<div align="center">
+
+[![Procura](https://github-readme-stats.vercel.app/api/pin/?username=danish-2323&repo=procura&theme=github_dark&hide_border=true)](https://github.com/danish-2323/procura)
+
+</div>
+
+More projects and implementations:
+
+- [Explore all repositories →](https://github.com/danish-2323?tab=repositories)
+
+## `05 / CURRENT OBJECTIVES`
+
+- Strengthening problem-solving and Data Structures & Algorithms.
+- Engineering scalable backend applications with Java and Spring Boot.
+- Exploring practical AI/ML architectures and applications.
+- Studying causal inference, graph-based learning, and NLP.
+- Building projects with real-world engineering standards.
 
 ---
 
 <div align="center">
 
-*Learn continuously. Build thoughtfully. Engineer intelligently.*
+**THINK DEEPLY. BUILD SYSTEMATICALLY. IMPROVE CONSTANTLY.**
+
+<br/>
+
+<sub>© Danish M | AI & Data Science</sub>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:00D9FF&height=3" width="100%"/>
 
 </div>
